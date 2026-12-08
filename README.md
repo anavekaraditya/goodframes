@@ -20,12 +20,6 @@ shaken and blinking frames, keeps the best shot of every moment, and tells you *
 [Keyboard](#keyboard-shortcuts) · [Privacy and cost](#privacy-and-cost) · [FAQ](#faq) ·
 [Development](#development)
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/results-light.jpg">
-  <img src="docs/screenshots/results.jpg" alt="Goodframes results: six picks from a golden-hour portrait session, each with Claude's reason underneath" width="100%">
-</picture>
 
 </div>
 

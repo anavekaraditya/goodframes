@@ -16,7 +16,7 @@ shaken and blinking frames, keeps the best shot of every moment, and tells you *
 
 **[Download the beta for Mac](https://github.com/anavekaraditya/goodframes/releases/latest)**
 
-[Features](#features) · [Download](#download) · [Run from source](#run-from-source) · [How it works](#how-it-works) ·
+[Three steps](#a-cull-in-three-steps) · [Features](#features) · [Download](#download) · [Run from source](#run-from-source) · [How it works](#how-it-works) ·
 [Keyboard](#keyboard-shortcuts) · [Privacy and cost](#privacy-and-cost) · [FAQ](#faq) ·
 [Development](#development)
 
@@ -37,14 +37,41 @@ your Mac, then has Claude look at what's left the way an editor would: the momen
 expression, the light and the composition. Every pick comes with a reason you can read, check
 and overrule.
 
-- 🎯 **It knows what the shoot is for.** Tell it "a styled portfolio session, natural
-  expressions, I love sun flare" and the cull follows that brief.
-- 💬 **It explains every decision.** "A real, unforced smile with warm side light on her face."
-  No black-box scores.
-- 💎 **It rescues frames.** *Hidden gems* are strong photos with a fixable flaw, and each one
-  comes with an edit recipe.
-- 🔒 **Your originals never change.** Nothing is moved, renamed or deleted. Picks are copied
-  out next to them.
+| | |
+|---|---|
+| **It knows what the shoot is for** | Tell it "a styled portfolio session, natural expressions, I love sun flare" and the cull follows that brief. |
+| **It explains every decision** | "A real, unforced smile with warm side light on her face." No black-box scores. |
+| **It rescues frames** | *Hidden gems* are strong photos with a fixable flaw, and each one comes with an edit recipe. |
+| **Your originals never change** | Nothing is moved, renamed or deleted. Picks are copied out next to them. |
+
+## A cull in three steps
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**1. Brief**<br>
+Say what the shoot is for. Claude writes a short brief and shows the price before anything is sent.
+
+</td>
+<td width="33%" valign="top">
+
+**2. Pick**<br>
+Near-copies are grouped into moments. Each moment gets one pick and a reason you can read.
+
+</td>
+<td width="33%" valign="top">
+
+**3. Rescue**<br>
+Frames with a fixable flaw become hidden gems, with an edit recipe and a preview of the result.
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="docs/explainers/moment.gif" alt="Animation: Claude scores three frames of one moment, marks the first as the pick and explains why. The user makes the third frame the pick, then presses U to undo." width="100%">
+</p>
 
 ## Features
 
@@ -74,7 +101,13 @@ who isn't part of the shoot. Each fix can be undone, and it's kept with the shoo
 face in a photo's detail view opens that person. Goodframes only groups similar faces within one
 shoot. Names are yours to add, and they stay on your Mac like the grouping does.
 
+<img src="docs/explainers/brief.gif" alt="Animation: the user describes the shoot, Claude replies, the brief fills in on the right with an estimated cost of about $0.35, and the user clicks Start the cull" width="100%">
+
+<details>
+<summary>Screenshot of the brief in the app</summary>
+<br>
 <img src="docs/screenshots/brief.jpg" alt="The brief: a short conversation with Claude on the left, and the brief it wrote on the right, with the estimated cost" width="100%">
+</details>
 
 ### See the shoot sorted into moments
 
@@ -107,6 +140,8 @@ Each gem also shows a **before/after preview**: the recipe applied to the photo 
 shadows, white balance, straighten, crop), so you can see the rescued frame before you open an
 editor. Press `E` to switch between the two. The preview is made on your Mac and costs nothing.
 
+<img src="docs/explainers/gem.gif" alt="Animation: a dark portrait is marked as a hidden gem with an edit recipe; pressing E shows the photo after the recipe, with his face lifted out of the shadow and an after-edit score of 8.4" width="100%">
+
 ### Look closer, then send it
 
 Open any photo to see why it was picked or passed over. The panel leads with what matters: its
@@ -115,7 +150,7 @@ score is still there under **All scores**. **Save a copy** puts the original fil
 choose, and **Share** opens the Mac's share menu (AirDrop, Messages, Mail and the rest). A RAW
 file is shared as a full-size JPEG, so it opens on any phone.
 
-<img src="docs/screenshots/gem.jpg" alt="A dark silhouette portrait marked as a hidden gem, with the edit recipe: lift exposure and shadows to bring out his face" width="100%">
+<img src="docs/screenshots/gem.jpg" alt="Photo detail for a hidden gem: its scores, the edit recipe, and Pick, Hidden gem and Reject buttons" width="100%">
 
 ### Start a cull the moment the card goes in
 
@@ -330,3 +365,6 @@ Screenshots show a demo shoot made from free [Unsplash](https://unsplash.com) ph
 [@marulla](https://unsplash.com/@marulla) and
 [@larsvanpoucke](https://unsplash.com/@larsvanpoucke). Some frames were reframed, blurred or
 re-exposed to make realistic bursts, and the reviews shown were written for the demo.
+
+The animated explainers are illustrations of the app's screens, built with
+[Stageshow](docs/explainers/source/README.md) from the same demo photos.

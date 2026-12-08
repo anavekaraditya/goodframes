@@ -1,0 +1,82 @@
+/* Goodframes look, shared by the README explainers. Tokens from photocull/ui/styles.css. */
+.gf {
+  & .ss-stage {
+    --gf-serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
+    --gf-bg: #171512;
+    --gf-bg-2: #1e1b17;
+    --gf-panel: #27231e;
+    --gf-line: #332e28;
+    --gf-line-2: #3f3831;
+    --gf-text: #f3ede4;
+    --gf-muted: #a9a196;
+    --gf-faint: #7d766c;
+    --gf-pick: #dfbd78;
+    --gf-pick-ink: #e3c483;
+    --gf-on-pick: #1c1608;
+    --gf-gem: #cc7b54;
+    --gf-gem-ink: #e09670;
+    --gf-on-gem: #1c0f07;
+
+    --ss-canvas: var(--gf-bg);
+    --ss-surface: var(--gf-bg-2);
+    --ss-chrome: var(--gf-bg);
+    --ss-raised: var(--gf-panel);
+    --ss-fill: var(--gf-panel);
+    --ss-line: rgba(255, 240, 220, 0.08);
+    --ss-text: var(--gf-muted);
+    --ss-text-strong: var(--gf-text);
+    --ss-text-faint: var(--gf-faint);
+    --ss-icon: var(--gf-muted);
+    --ss-accent: var(--gf-pick);
+    --ss-accent-text: var(--gf-pick-ink);
+    --ss-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    --ss-shadow-hero: 0 0 0 1px rgba(255, 240, 220, 0.07), 0 40px 80px -20px rgba(60, 40, 15, 0.55), 0 18px 36px -18px rgba(0, 0, 0, 0.5);
+    --ss-shadow-satellite: 0 0 0 1px rgba(255, 240, 220, 0.08), 0 18px 40px -10px rgba(0, 0, 0, 0.6), 0 4px 12px -4px rgba(0, 0, 0, 0.4);
+
+    overflow: hidden;
+    border-radius: 0;
+    background:
+      radial-gradient(70% 90% at 15% 0%, rgba(223, 189, 120, 0.35), transparent 70%),
+      radial-gradient(60% 80% at 100% 100%, rgba(204, 123, 84, 0.28), transparent 70%),
+      #2a241d;
+    font: 13px/1.45 var(--ss-font);
+    color: var(--gf-text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .gf-win {
+    position: absolute;
+    box-shadow: var(--ss-shadow-hero);
+    background: var(--gf-bg);
+  }
+  .gf-win .ss-window__body { background: var(--gf-bg); color: var(--gf-text); }
+  .gf-win .ss-window__bar { background: var(--gf-bg); border-bottom: 1px solid var(--gf-line); }
+
+  .gf-title {
+    font-family: var(--gf-serif);
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.01em;
+    color: var(--gf-text);
+  }
+  .gf-serif { font-family: var(--gf-serif); }
+
+  .gf-tag {
+    display: inline-flex;
+    align-items: center;
+    height: 20px;
+    padding: 0 7px;
+    border-radius: 4px;
+    font-size: 11.5px;
+    font-weight: 600;
+    background: var(--gf-panel);
+    color: var(--gf-muted);
+    transition: background 0.4s ease, color 0.4s ease;
+  }
+  .gf-tag[data-pick] { background: var(--gf-pick); color: var(--gf-on-pick); }
+  .gf-tag[data-gem] { background: var(--gf-gem); color: var(--gf-on-gem); }
+
+  .gf-btn.ss-button { --ss-button-bg: var(--gf-panel); }
+  .gf-btn.ss-button[data-variant="primary"] { background: var(--gf-pick); color: var(--gf-on-pick); font-weight: 600; }
+  .gf-btn.ss-button[data-variant="secondary"] { background: var(--gf-panel); color: var(--gf-text); box-shadow: inset 0 0 0 1px var(--gf-line-2); }
+}
